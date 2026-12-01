@@ -15,6 +15,7 @@ const COLUNAS = [
   { titulo: 'Nome completo', valor: (r) => r.nome_completo },
   { titulo: 'CPF', valor: (r) => r.cpf ?? '' },
   { titulo: 'Matrícula funcional', valor: (r) => r.matricula_funcional ?? '' },
+  { titulo: 'E-mail institucional', valor: (r) => r.email_institucional ?? '' },
   { titulo: 'Órgão/unidade', valor: (r) => r.orgao_unidade ?? '' },
   { titulo: 'Secretaria', valor: (r) => r.secretaria ?? '' },
   { titulo: 'Unidade gestora', valor: (r) => r.unidade_gestora ?? '' },
